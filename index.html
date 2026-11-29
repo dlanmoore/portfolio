@@ -1,53 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Dylan Moore</title>
-
-    <style>
-        ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        li {
-            display: grid;
-            grid-template-columns: 260px 20px auto;
-            margin-bottom: 5px;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div id="odin-container">
-        <ul>
-            <li><a href="https://recipes.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Recipes</a><span>|</span><a href="https://github.com/dlanmoore/odin-recipes" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-            <li><a href="https://landing.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Landing Page</a><span>|</span><a href="https://github.com/dlanmoore/odin-landing-page" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-            <li><a href="https://rps.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Rock, Paper, Scissors</a><span>|</span><a href="https://github.com/dlanmoore/odin-rps" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-            <li><a href="https://sketch.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Sketchpad</a><span>|</span><a href="https://github.com/dlanmoore/odin-sketch" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-            <li><a href="https://calc.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Calculator</a><span>|</span><a href="https://github.com/dlanmoore/odin-calculator" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
-        </ul>
-    </div>
-
-    <div id="cs50-container">
-        <ul>
-            <li><a href="https://github.com/dlanmoore/cs50-cash" target="_blank" rel="noopener noreferrer">Cash Calculator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/1/cash/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-caesar" target="_blank" rel="noopener noreferrer">Caesar Cipher</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/2/caesar/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-readability" target="_blank" rel="noopener noreferrer">Readability Calculator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/2/readability/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-scrabble" target="_blank" rel="noopener noreferrer">Scrabble Scoring Calculator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/2/scrabble/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-plurality" target="_blank" rel="noopener noreferrer">Plurality Voting Simulator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/3/plurality/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-runoff" target="_blank" rel="noopener noreferrer">Runoff Voting Simulator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/3/runoff/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-filter" target="_blank" rel="noopener noreferrer">Image Filters</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/4/filter/less/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-recover" target="_blank" rel="noopener noreferrer">JPEG Image Recovery</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/4/recover/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-volume" target="_blank" rel="noopener noreferrer">Volume Modifier</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/4/volume/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-inheritance" target="_blank" rel="noopener noreferrer">Genetic Inheritance</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/5/inheritance/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-speller" target="_blank" rel="noopener noreferrer">Spell Checker</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/5/speller/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-dna" target="_blank" rel="noopener noreferrer">DNA Profiling</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/6/dna/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-homepage" target="_blank" rel="noopener noreferrer">Homepage</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/8/homepage/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-trivia" target="_blank" rel="noopener noreferrer">Trivia Quiz</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/8/trivia/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-finance" target="_blank" rel="noopener noreferrer">Stock Simulator</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/psets/9/finance/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-            <li><a href="https://github.com/dlanmoore/cs50-project" target="_blank" rel="noopener noreferrer">CS50 Final Project: TypeWise</a><span>|</span><a href="https://cs50.harvard.edu/x/2025/project/" target="_blank" rel="noopener noreferrer">Project Instructions</a></li>
-        </ul>
-    </div>
+    <header>
+        <a href="https://www.dylanmoore.uk/" id="name">dylan moore</a>
+        <nav>
+            <a href="#">about</a>
+            <a href="#">featured work</a>
+            <a href="#">portfolio</a>
+            <a href="#">curriculum vitae</a>
+        </nav>
+        <div class="logos">
+            <a href="https://www.github.com/dlanmoore" target="_blank" rel="noopener noreferrer">
+                <img src="images/githubLogo.svg" alt="GitHub Logo">
+            </a>
+            <a href="https://www.linkedin.com/in/dlanmoore" target="_blank" rel="noopener noreferrer">
+                <img src="images/linkedinLogo.svg" alt="LinkedIn Logo">
+            </a>
+        </div>
+    </header>
+    <main>
+    </main>
+    <footer>
+    </footer>
 </body>
 </html>
