@@ -1,5 +1,5 @@
 main.projects-page {
-  max-width: 1400px;
+  max-width: 90vw;
   margin: 0 auto;
   padding: 60px 40px;
 }
@@ -37,6 +37,18 @@ main.projects-page {
   color: #333;
   font-size: 13px;
 }
+
+/* SECTION POSITIONING */
+#top {
+    display: flex;
+    justify-content: flex-start;
+}
+
+#cs50 {
+    display: flex;
+    justify-content: flex-end;
+}
+
 
 /* TABLE */
 .table-container {
