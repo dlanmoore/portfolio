@@ -2,10 +2,12 @@ main.projects-page {
   max-width: 90vw;
   margin: 0 auto;
   padding: 60px 40px;
+  display: block;
 }
 
 /* PROJECT SECTIONS */
 .projects-section {
+  width: 100%;
   margin-bottom: 30px;
   border: 1px solid #dedede;
   border-radius: 10px;
@@ -32,7 +34,7 @@ main.projects-page {
 
 .section-heading span {
   padding: 5px 10px;
-  border-radius: 20px;
+  border-radius: 8px;
   background-color: #eaeaea;
   color: #333;
   font-size: 13px;
@@ -40,15 +42,14 @@ main.projects-page {
 
 /* SECTION POSITIONING */
 #top {
-    display: flex;
-    justify-content: flex-start;
+  width: 65%;
+  margin-right: auto;
 }
 
 #cs50 {
-    display: flex;
-    justify-content: flex-end;
+  width: 65%;
+  margin-left: auto;
 }
-
 
 /* TABLE */
 .table-container {
@@ -99,7 +100,21 @@ td a:hover {
   text-decoration: underline;
 }
 
+.coming-soon {
+  color: #999;
+  font-style: italic;
+}
+
 /* RESPONSIVE */
+@media (max-width: 1000px) {
+  main.projects-page {
+    padding: 40px 25px;
+  }
+  #top, #cs50 {
+    width: 100%;
+  }
+}
+
 @media (max-width: 768px) {
   main.projects-page {
     padding: 30px 15px;
