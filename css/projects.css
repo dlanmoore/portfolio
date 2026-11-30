@@ -1,6 +1,47 @@
-main {
+main.projects-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+/* PROJECT SECTIONS */
+.projects-section {
+  margin-bottom: 30px;
+  border: 1px solid #dedede;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border-bottom: 1px solid #dedede;
+  background-color: #fafafa;
+}
+
+.section-heading h2 {
   margin: 0;
-  padding: 0;
+  font-size: 20px;
+  font-weight: 650;
+  color: #111;
+}
+
+.section-heading span {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #eaeaea;
+  color: #333;
+  font-size: 13px;
+}
+
+/* TABLE */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
 }
 
 table {
@@ -12,26 +53,52 @@ table {
 }
 
 th, td {
-  padding: 15px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eaeaea;
+  white-space: nowrap;
 }
 
 th {
-  background-color: #e5e5e5;
+  background-color: #fff;
+  font-size: 13px;
+  font-weight: 650;
+  color: #333;
 }
 
-tbody tr:nth-child(odd) {
-  background-color: #fff;
+td {
+  font-size: 14px;
 }
 
 tbody tr:nth-child(even) {
-  background-color: #f2f2f2;
+  background-color: #fafafa;
 }
 
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* LINKS */
 td a {
-  color: #222;
+  color: #174ea6;
   text-decoration: none;
 }
 
 td a:hover {
   text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  main.projects-page {
+    padding: 30px 15px;
+  }
+  .section-heading {
+    padding: 14px;
+  }
+  .section-heading h2 {
+    font-size: 18px;
+  }
+  th, td {
+    padding: 12px;
+  }
 }
