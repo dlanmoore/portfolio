@@ -19,10 +19,17 @@ main.projects-page {
 .section-heading {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   padding: 15px 20px;
+  gap: 8px;
   border-bottom: 1px solid #dedede;
   background-color: #fafafa;
+}
+
+.section-heading .section-title {
+  margin: 0 auto 0 0;
+  font-size: 20px;
+  font-weight: 650;
+  color: #111;
 }
 
 .section-heading h2 {
