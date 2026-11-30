@@ -96,3 +96,25 @@ body {
 .card-links a:hover {
     text-decoration: underline;
 }
+
+#github {
+    border: none;
+}
+
+#github .card-content {
+    display: flex;
+    border: none;
+    background-color: #111;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+
+#github img {
+    height: 70px;
+}
+
+#github p {
+    padding-top: 10px;
+    color: white;
+}
