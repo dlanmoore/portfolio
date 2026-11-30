@@ -9,8 +9,18 @@
     align-items: stretch;
 }
 
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
 /* PROJECTS BACKGROUND GRID */
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
     background-color: #fff;
 
     /* CHECKER BACKGROUND */
