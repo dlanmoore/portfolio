@@ -1,138 +1,24 @@
-main.projects-page {
-  max-width: 90vw;
-  margin: 0 auto;
-  padding: 60px 40px;
-  display: block;
+/* FEATURED PROJECTS */
+#featured-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    width: 90%;
+    margin: 60px auto;
 }
 
-/* PROJECT SECTIONS */
-.projects-section {
-  width: 100%;
-  margin-bottom: 30px;
-  border: 1px solid #dedede;
-  border-radius: 10px;
-  overflow: hidden;
-  background-color: #fff;
+/* CARDS */
+.card {
+    flex: 1;
+    padding: 25px;
+    border: 1px solid #dedede;
+    border-radius: 3px;
+    background-color: #fff;
 }
 
-/* SECTION HEADINGS */
-.section-heading {
-  display: flex;
-  align-items: center;
-  padding: 15px 20px;
-  gap: 8px;
-  border-bottom: 1px solid #dedede;
-  background-color: #fafafa;
-}
-
-.section-heading .section-title {
-  margin: 0 auto 0 0;
-  font-size: 20px;
-  font-weight: 650;
-  color: #111;
-}
-
-.section-heading h2 {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 650;
-  color: #111;
-}
-
-.section-heading span {
-  padding: 5px 10px;
-  border-radius: 8px;
-  background-color: #eaeaea;
-  color: #333;
-  font-size: 13px;
-}
-
-/* SECTION POSITIONING */
-#top {
-  width: 65%;
-  margin-right: auto;
-}
-
-#cs50 {
-  width: 65%;
-  margin-left: auto;
-}
-
-/* TABLE */
-.table-container {
-  width: 100%;
-  overflow-x: auto;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-  background-color: white;
-  color: #111;
-}
-
-th, td {
-  padding: 12px 16px;
-  border-bottom: 1px solid #eaeaea;
-  white-space: nowrap;
-}
-
-th {
-  background-color: #fff;
-  font-size: 13px;
-  font-weight: 650;
-  color: #333;
-}
-
-td {
-  font-size: 14px;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #fafafa;
-}
-
-tbody tr:last-child td {
-  border-bottom: none;
-}
-
-/* LINKS */
-td a {
-  color: #174ea6;
-  text-decoration: none;
-}
-
-td a:hover {
-  text-decoration: underline;
-}
-
-.coming-soon {
-  color: #999;
-  font-style: italic;
-}
-
-/* RESPONSIVE */
-@media (max-width: 1000px) {
-  main.projects-page {
-    padding: 40px 25px;
-  }
-  #top, #cs50 {
-    width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  main.projects-page {
-    padding: 30px 15px;
-  }
-  .section-heading {
-    padding: 14px;
-  }
-  .section-heading h2 {
-    font-size: 18px;
-  }
-  th, td {
-    padding: 12px;
-  }
+/* CARD HEADINGS */
+.card h1 {
+    font-size: 20px;
+    font-weight: 650;
+    color: #111;
 }
