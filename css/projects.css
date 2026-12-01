@@ -1,3 +1,4 @@
+
 /* FEATURED CONTAINER */
 #featured-container {
     display: grid;
@@ -5,7 +6,7 @@
     grid-auto-rows: 1fr;
     gap: 25px;
     width: 85%;
-    margin: 60px auto;
+    margin: 45px auto;
     align-items: stretch;
 }
 
@@ -73,13 +74,26 @@ body {
     font-size: 15px;
 }
 
+/* ACADEMIC HONESTY POLICY */
+.card-content:has(.policy) .policy {
+    margin-top: auto;
+    margin-bottom: 25px;
+    min-height: 48px;
+    display: flex;
+    align-items: flex-end;
+}
+
 /* TECHNOLOGY TAGS */
 .tech-stack {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: auto;
     margin-bottom: 25px;
+}
+
+/* PUSH TECHNOLOGY TAGS DOWN ON OTHER CARDS */
+.card-content:not(:has(.policy)) .tech-stack {
+    margin-top: auto;
 }
 
 .tech-stack span {
@@ -107,6 +121,7 @@ body {
     text-decoration: underline;
 }
 
+/* GITHUB CARD */
 #github {
     border: none;
 }
