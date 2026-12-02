@@ -1,3 +1,7 @@
+/* --------------- */
+/* DEFAULT STYLING */
+/* --------------- */
+
 * {
     margin: 0;
     padding: 0;
@@ -5,4 +9,64 @@
     font-family: figtree, sans-serif;
     font-size: 16px;
     text-decoration: none;
+}
+
+/* -------------- */
+/* NAVBAR STYLING */
+/* -------------- */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 30px 100px;
+    background-color: #111;
+
+    position: relative;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+} nav a {
+    color: white;
+  }
+
+#name {
+    font-size: 24px;
+    color: white;
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} .logos img {
+    height: 30px;
+    width: auto;
+}
+
+/* ------------ */
+/* BODY STYLING */
+/* ------------ */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-color: #fff;
+
+    /* CHECKER BACKGROUND */
+    background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
+
+    background-size: 40px 40px;
+    background-attachment: fixed;
 }
