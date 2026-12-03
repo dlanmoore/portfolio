@@ -14,11 +14,11 @@
 
   <body>
     <header>
-      <a href="{{ url_for('index') }}" id="name">dylan moore</a>
+      <a href="{{ url_for('about') }}" id="name">dylan moore</a>
       <nav>
-        <a href="#">about</a>
+        <a href="{{ url_for('about') }}">about</a>
         <a href="{{ url_for('projects') }}">projects</a>
-        <a href="#">triathlon</a>
+        <a href="{{ url_for('triathlon') }}">triathlon</a>
         <a href="{{ url_for('cv') }}">curriculum vitae</a>
       </nav>
       <div class="logos">
