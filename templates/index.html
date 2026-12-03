@@ -3,11 +3,12 @@
 
   <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dylan Moore</title>
     <!-- STYLESHEET IMPORTS -->
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/cards.css">
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cards.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,30 +17,23 @@
 
   <body>
     <header>
-      <a href="index.html" id="name">dylan moore</a>
+      <a href="{{ url_for('index') }}" id="name">dylan moore</a>
       <nav>
         <a href="#">about</a>
-        <a href="projects.html">projects</a>
+        <a href="{{ url_for('projects') }}">projects</a>
         <a href="#">triathlon</a>
-        <a href="cv.html">curriculum vitae</a>
+        <a href="{{ url_for('cv') }}">curriculum vitae</a>
       </nav>
       <div class="logos">
         <a href="https://www.github.com/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="images/githubLogo.svg" alt="GitHub Logo">
+          <img src="{{ url_for('static', filename='images/githubLogo.svg') }}" alt="GitHub Logo">
         </a>
         <a href="https://www.linkedin.com/in/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="images/linkedinLogo.svg" alt="LinkedIn Logo">
+          <img src="{{ url_for('static', filename='images/linkedinLogo.svg') }}" alt="LinkedIn Logo">
         </a>
       </div>
     </header>
     <main>
-      <div class="card-container">
-        <div class="card">
-          <div class="card-content">
-            <img src="images/linkedinLogo.svg" alt="linkedIn logo">
-          </div>
-        </div>
-      </div>
     </main>
   </body>
 
