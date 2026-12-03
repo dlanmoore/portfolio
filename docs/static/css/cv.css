@@ -1,0 +1,20 @@
+html, body {
+  margin: 0;
+  height: 100dvh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: flex;
+}
+
+main iframe {
+  flex: 1;
+  width: 100%;
+  border: none;
+}

@@ -1,0 +1,187 @@
+/* --------------- */
+/* DEFAULT STYLING */
+/* --------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+
+    font-family: figtree, sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* -------------- */
+/* NAVBAR STYLING */
+/* -------------- */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 30px 100px;
+    background-color: #111;
+
+    position: relative;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+} nav a {
+    color: white;
+  }
+
+#name {
+    font-size: 24px;
+    color: white;
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} .logos img {
+    height: 30px;
+    width: auto;
+}
+
+/* ------------ */
+/* BODY STYLING */
+/* ------------ */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-color: #fff;
+
+    /* CHECKER BACKGROUND */
+    background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.035) 1px, transparent 1px);
+
+    background-size: 40px 40px;
+    background-attachment: fixed;
+}
+
+/* ------------ */
+/* CARD STYLING */
+/* ------------ */
+
+/* CARDS */
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #dedede;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* CARD CONTENT */
+.card-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* CARD HEADINGS */
+.card h1 {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: 650;
+    color: #111;
+}
+
+/* CARD DESCRIPTION */
+.card p {
+    margin: 0 0 25px;
+    line-height: 1.6;
+    color: #444;
+    font-size: 15px;
+}
+
+/* ACADEMIC HONESTY POLICY */
+.card-content:has(.policy) .policy {
+    margin-top: auto;
+    margin-bottom: 25px;
+    min-height: 48px;
+    display: flex;
+    align-items: flex-end;
+}
+
+/* TECHNOLOGY TAGS */
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+/* PUSH TECHNOLOGY TAGS DOWN ON OTHER CARDS */
+.card-content:not(:has(.policy)) .tech-stack {
+    margin-top: auto;
+}
+
+.tech-stack span {
+    padding: 5px 10px;
+    background-color: #f2f2f2;
+    border-radius: 3px;
+    font-size: 12px;
+    color: #444;
+}
+
+/* CARD LINKS */
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card-links a {
+    color: #222;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.card-links a:hover {
+    text-decoration: underline;
+}
+
+/* GITHUB CARD */
+#github {
+    border: none;
+}
+
+#github .card-content {
+    display: flex;
+    border: none;
+    background-color: #111;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+
+#github img {
+    height: 70px;
+}
+
+#github p {
+    padding-top: 10px;
+    color: white;
+}
