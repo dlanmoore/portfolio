@@ -1,180 +1,147 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% block title %}Dylan Moore | Projects{% endblock %}
 
-    <title>Dylan Moore | Projects</title>
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cards.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/projects.css') }}">
+{% endblock %}
 
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/cards.css">
-    <link rel="stylesheet" href="css/projects.css">
+{% block content %}
+<section id="featured-container">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-  </head>
+  <div class="card">
+    <div class="card-content">
+      <h1>Sketchpad</h1>
 
-  <body>
-    <header>
-      <a href="base.html" id="name">dylan moore</a>
+      <p>A web-based version of an etch-a-sketch coded with HTML, CSS, and JavaScript. Includes features such as dynamic grid resizing, rainbow colouring mode, and a click to paint option.</p>
 
-      <nav>
-        <a href="#">about</a>
-        <a href="projects.html">projects</a>
-        <a href="#">triathlon</a>
-        <a href="cv.html">curriculum vitae</a>
-      </nav>
-
-      <div class="logos">
-        <a href="https://www.github.com/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="images/githubLogo.svg" alt="GitHub Logo">
-        </a>
-
-        <a href="https://www.linkedin.com/in/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="images/linkedinLogo.svg" alt="LinkedIn Logo">
-        </a>
+      <div class="tech-stack">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
       </div>
-    </header>
 
-    <main>
-      <section id="featured-container">
+      <div class="card-links">
+        <a href="https://sketch.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+        <a href="https://github.com/dlanmoore/odin-sketch" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>Sketchpad</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>Calculator</h1>
 
-            <p>A web-based version of an etch-a-sketch coded with HTML, CSS, and JavaScript. Includes features such as dynamic grid resizing, rainbow colouring mode, and a click to paint option.</p>
+      <p>A web-based calculator coded with HTML, CSS, and JavaScript. Includes a full graphic user interface, keyboard input, previous answer tracking and decimal trimming to fit the display.</p>
 
-            <div class="tech-stack">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
+      <div class="tech-stack">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://sketch.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
-              <a href="https://github.com/dlanmoore/odin-sketch" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://calc.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+        <a href="https://github.com/dlanmoore/odin-calculator" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>Calculator</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>Flashcard Revision Tool</h1>
 
-            <p>A web-based calculator coded with HTML, CSS, and JavaScript. Includes a full graphic user interface, keyboard input, previous answer tracking and decimal trimming to fit the display.</p>
+      <p>A command-line flashcard revision tool built using Python and SQLite that helps users memorise text by creating a typing test using your flashcards, with timing and accuracy tracking across several game modes.</p>
 
-            <div class="tech-stack">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
+      <div class="tech-stack">
+        <span>Python</span>
+        <span>SQLite</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://calc.dylanmoore.uk" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
-              <a href="https://github.com/dlanmoore/odin-calculator" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://github.com/dlanmoore/cs50-project" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>Flashcard Revision Tool</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>File Organiser</h1>
 
-            <p>A command-line flashcard revision tool built using Python and SQLite that helps users memorise text by creating a typing test using your flashcards, with timing and accuracy tracking across several game modes.</p>
+      <p>A Python-based file organisation tool that automatically sorts files into categorised directories based on their file extensions using a dictionary-based lookup system for efficient categorisation.</p>
 
-            <div class="tech-stack">
-              <span>Python</span>
-              <span>SQLite</span>
-            </div>
+      <div class="tech-stack">
+        <span>Python</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://github.com/dlanmoore/cs50-project" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://github.com/dlanmoore/file-organiser" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>File Organiser</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>Stock Trading Simulator</h1>
 
-            <p>A Python-based file organisation tool that automatically sorts files into categorised directories based on their file extensions using a dictionary-based lookup system for efficient categorisation.</p>
+      <p>A web application built using Python, Flask, HTML, CSS, and SQLite that allows users to manage a virtual stock portfolio using simulated cash and real stock prices.</p>
+      <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
 
-            <div class="tech-stack">
-              <span>Python</span>
-            </div>
+      <div class="tech-stack">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>SQLite</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://github.com/dlanmoore/file-organiser" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://cs50.harvard.edu/x/2025/psets/9/finance/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>Stock Trading Simulator</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>JPEG File Recovery</h1>
 
-            <p>A web application built using Python, Flask, HTML, CSS, and SQLite that allows users to manage a virtual stock portfolio using simulated cash and real stock prices.</p>
-            <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
+      <p>A command-line JPEG recovery program written in C that scans raw memory card data for JPEG signatures, identifies JPEG headers, and reconstructs individual images from 512-byte blocks.</p>
+      <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
 
-            <div class="tech-stack">
-              <span>Python</span>
-              <span>Flask</span>
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>SQLite</span>
-            </div>
+      <div class="tech-stack">
+        <span>C</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://cs50.harvard.edu/x/2025/psets/9/finance/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://cs50.harvard.edu/x/2025/psets/4/recover/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>JPEG File Recovery</h1>
+  <div class="card">
+    <div class="card-content">
+      <h1>Image Filters</h1>
 
-            <p>A command-line JPEG recovery program written in C that scans raw memory card data for JPEG signatures, identifies JPEG headers, and reconstructs individual images from 512-byte blocks.</p>
-            <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
+      <p>A command-line image processing program written in the C programming language that applies visual filters to 24-bit BMP images by manipulating individual pixel colour values.</p>
+      <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
 
-            <div class="tech-stack">
-              <span>C</span>
-            </div>
+      <div class="tech-stack">
+        <span>C</span>
+      </div>
 
-            <div class="card-links">
-              <a href="https://cs50.harvard.edu/x/2025/psets/4/recover/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
-            </div>
-          </div>
-        </div>
+      <div class="card-links">
+        <a href="https://cs50.harvard.edu/x/2025/psets/4/filter/less/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
+      </div>
+    </div>
+  </div>
 
-        <div class="card">
-          <div class="card-content">
-            <h1>Image Filters</h1>
+  <a href="https://github.com/dlanmoore" target="_blank" rel="noopener noreferrer" id="github" class="card">
+    <div class="card-content">
+      <img src="{{ url_for('static', filename='images/githubFullLogo.svg') }}" alt="the GitHub logo">
+      <p>View more of my work on my GitHub</p>
+    </div>
+  </a>
 
-            <p>A command-line image processing program written in the C programming language that applies visual filters to 24-bit BMP images by manipulating individual pixel colour values.</p>
-            <p class="policy">Private repository due to the Harvard CS50 Academic Honesty Policy.</p>
-
-            <div class="tech-stack">
-              <span>C</span>
-            </div>
-
-            <div class="card-links">
-              <a href="https://cs50.harvard.edu/x/2025/psets/4/filter/less/" target="_blank" rel="noopener noreferrer">Project Briefing ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <a href="https://github.com/dlanmoore" target="_blank" rel="noopener noreferrer" id="github" class="card">
-          <div class="card-content">
-            <img src="images/githubFullLogo.svg" alt="the GitHub logo">
-            <p>View more of my work on my GitHub</p>
-          </div>
-        </a>
-      </section>
-    </main>
-  </body>
-
-</html>
+</section>
+{% endblock %}

@@ -1,40 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dylan Moore</title>
-    <!-- STYLESHEET IMPORTS -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/cards.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
-    <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-  </head>
+{% block title %}Dylan Moore | Homepage{% endblock %}
 
-  <body>
-    <header>
-      <a href="{{ url_for('index') }}" id="name">dylan moore</a>
-      <nav>
-        <a href="#">about</a>
-        <a href="{{ url_for('projects') }}">projects</a>
-        <a href="#">triathlon</a>
-        <a href="{{ url_for('cv') }}">curriculum vitae</a>
-      </nav>
-      <div class="logos">
-        <a href="https://www.github.com/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="{{ url_for('static', filename='images/githubLogo.svg') }}" alt="GitHub Logo">
-        </a>
-        <a href="https://www.linkedin.com/in/dlanmoore" target="_blank" rel="noopener noreferrer">
-          <img src="{{ url_for('static', filename='images/linkedinLogo.svg') }}" alt="LinkedIn Logo">
-        </a>
-      </div>
-    </header>
-    <main>
-    </main>
-  </body>
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cv.css') }}">
+{% endblock %}
 
-</html>
+{% block content %}
+{% endblock %}
